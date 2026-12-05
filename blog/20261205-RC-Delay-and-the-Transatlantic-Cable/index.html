@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<!--suppress ALL -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>RC Delay and the Transatlantic Cable in 1858</title>
+    <script src="script/quarkdown.js"></script>
+    <script>const capabilities = window.quarkdownCapabilities</script>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="theme/theme.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" integrity="sha384-5TcZemv2l/9On385z///+d7MSYlvIEw9FuZTIdZ14vJLqWphw7e7ZPuOiCHJcFCP" crossorigin="anonymous">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.js" integrity="sha384-cMkvdD8LoxVzGF/RPUKAcvmm49FQ0oxwDF3BGKtDXcEc+T1b2N+teh/OJfpU0jr6" crossorigin="anonymous"></script>
+    <script>
+        capabilities.math = true;
+
+        window.texMacros = {
+        }
+    </script>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Source+Code+Pro&display=swap');
+
+        body {
+            --qd-main-custom-font: 'Inter';
+            --qd-code-custom-font: 'Source Code Pro';
+            --qd-main-font-size: 14.0pt;
+        }
+
+        .page-break {
+            break-before: always;
+        }
+
+        .quarkdown-plain .page-break {
+            break-before: avoid;
+            break-after: avoid;
+        }
+
+        body.quarkdown-plain {
+            margin: 2.5cm 2.5cm 2.5cm 2.5cm;
+        }
+        /* Responsive handling */
+        @media screen and (max-width: 1023px) {
+            body.quarkdown-plain > main {
+                min-width: 80%;
+                max-width: 100%;
+            }
+        }
+
+
+        body.quarkdown-slides .reveal {
+            width: 8.5in;
+            height: 11.0in;
+        }
+
+        @page {
+            size: 8.5in 11.0in;
+            margin: 2.5cm 2.5cm 2.5cm 2.5cm;
+        }
+
+        p {
+        }
+    </style>
+    <script>
+        const doc = new PlainDocument();
+        prepare(doc);
+    </script>
+</head>
+<body class="quarkdown quarkdown-plain">
+<aside id="margin-area-left" class="margin-area"></aside>
+<main>
+    <style data-hidden="">:root {
+    --qd-code-block-font-size: 11pt;
+    --qd-code-block-font-size: 11pt;
+}
+
+/* Code block background */
+.quarkdown pre {
+    background-color: #f5f5f5;
+    padding: 0em;
+    position: relative;
+}
+
+.quarkdown pre code {
+    background-color: transparent;
+}
+
+/* Code block reference text styling */
+.quarkdown pre[data-ref] {
+    margin-bottom: 1.5em !important;
+    padding-bottom: 0.5em !important;
+    overflow: visible !important;
+}
+
+.quarkdown pre .code-ref-text {
+    position: absolute !important;
+    bottom: -1.2em !important;
+    right: 0 !important;
+    font-size: 0.7em !important;
+    color: #888 !important;
+    font-style: italic !important;
+    pointer-events: none !important;
+    white-space: nowrap !important;
+    z-index: 10 !important;
+    line-height: 1.2 !important;
+}
+
+
+/* Heading subtitle styling - for date and author below h1 */
+.quarkdown .heading-subtitle {
+    display: block;
+    margin-top: -0.3em;
+    margin-bottom: 1em;
+    font-size: 1em !important;
+    color: #666 !important;
+    font-weight: normal !important;
+    font-style: normal !important;
+    line-height: 1.4;
+}
+
+.quarkdown h1 + .heading-subtitle,
+.quarkdown h1 + span.heading-subtitle {
+    display: block;
+    margin-top: -0.3em;
+    margin-bottom: 1em;
+    font-size: 1em !important;
+    color: #666 !important;
+    font-weight: normal !important;
+}
+
+/* Inline code styling - reduce padding and margin */
+.quarkdown .codespan-content {
+    margin: 0 0.1em;
+    padding: 0.15em 0.4em;
+    border-radius: 4px;
+}
+
+/* Excel-style table */
+.quarkdown table:not(pre table) {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5em 0;
+    background-color: #fff;
+    border: 1px solid #d0d7de;
+}
+
+.quarkdown table:not(pre table) th {
+    background-color: #f6f8fa;
+    font-weight: 600;
+    text-align: left;
+    padding: 0.6em 0.8em;
+    border: 1px solid #d0d7de;
+    color: #24292f;
+    line-height: 1.6;
+}
+
+.quarkdown table:not(pre table) td {
+    padding: 0.6em 0.8em;
+    border: 1px solid #d0d7de;
+    color: #24292f;
+    line-height: 1.6;
+}
+
+.quarkdown table:not(pre table) tr:hover {
+    background-color: #f6f8fa;
+}
+
+/* Override beaver theme: heading color red → blue */
+.quarkdown h1, .quarkdown h2, .quarkdown h3, .quarkdown h4, .quarkdown h5, .quarkdown h6 {
+    color: #1e3a8a !important;
+}
+
+/* Reduce heading font sizes */
+.quarkdown h1 {
+    font-size: 2.2em !important;
+    --h-font-scale: 2.2;
+    background-color: transparent !important;
+}
+
+.quarkdown h2 {
+    font-size: 1.7em !important;
+    --h-font-scale: 1.7;
+}
+
+.quarkdown h3 {
+    font-size: 1.4em !important;
+    --h-font-scale: 1.4;
+}
+
+.quarkdown h4 {
+    font-size: 1.25em !important;
+    --h-font-scale: 1.25;
+}
+
+.quarkdown h5, .quarkdown h6 {
+    font-size: 1.15em !important;
+    --h-font-scale: 1.15;
+}
+
+/* Hide line numbers in code blocks
+.quarkdown .hljs-ln-numbers {
+    display: none !important;
+}
+*/
+
+
+.quarkdown blockquote {
+    font-size: 0.9em !important;
+}
+
+/* Remove left border from plain blockquote */
+.quarkdown blockquote:not([class]) {
+    font-size: 1em !important;
+    border-left: none !important;
+    font-family: "Georgia", "Times New Roman", "Times", serif;
+    font-style: italic;
+    padding-left: 1.5em !important;
+    color: #555;
+}
+
+/* Image lightbox effect */
+.quarkdown figure img,
+.quarkdown img {
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+
+/* Add onclick handler via CSS */
+.quarkdown figure img,
+.quarkdown img {
+    pointer-events: auto;
+}
+
+/* Fix sidebar: hidden text should not be clickable */
+.quarkdown .sidebar a {
+    overflow: hidden;
+    position: relative;
+}
+
+/* Completely hide and disable text when not hovering */
+.quarkdown .sidebar a:not(:hover) span {
+    pointer-events: none !important;
+    visibility: hidden;
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.quarkdown .sidebar a:hover span {
+    pointer-events: auto;
+    visibility: visible;
+    position: static;
+    opacity: 1;
+    width: auto;
+    height: auto;
+}
+
+/* Reduce sidebar text size to prevent clipping */
+.quarkdown .sidebar a span {
+    font-size: 0.85em !important;
+    line-height: 1.3 !important;
+}
+
+/* Limit clickable area to only the visible line when not hovering */
+.quarkdown .sidebar a:not(:hover) {
+    clip-path: inset(0 0 0 0);
+}
+
+/* Lightbox modal */
+.image-lightbox {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    animation: fadeIn 0.3s;
+}
+
+.image-lightbox.active {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.image-lightbox img {
+    max-width: 90%;
+    max-height: 90%;
+    object-fit: contain;
+    animation: zoomIn 0.3s;
+    cursor: default;
+}
+
+.image-lightbox-close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: #fff;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+    line-height: 1;
+    transition: opacity 0.3s;
+}
+
+.image-lightbox-close:hover {
+    opacity: 0.7;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes zoomIn {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+#margin-area-left, #margin-area-right {
+    display: none !important;
+}
+body.quarkdown.quarkdown-plain {
+    justify-content: center !important;
+}
+body.quarkdown.quarkdown-plain > main {
+    max-width: 800px !important;   /* Maximum content width */
+    width: 90% !important;         /* Use 90% of available space */
+    margin: 0 auto !important;     /* Center horizontally */
+}
+
+/* Ensure images in row have consistent sizing and are centered */
+.quarkdown .stack-row {
+    justify-content: center !important;
+    align-items: center !important;
+}
+
+.quarkdown .stack-row p {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 0.5cm;
+    width: 100%;
+    text-align: center !important;
+    margin: 0 auto !important;
+}
+
+.quarkdown .stack-row img {
+    display: inline-block !important;
+    vertical-align: middle !important;
+    margin: 0 auto !important;
+}
+
+.quarkdown .row figure {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    text-align: center !important;
+    margin: 0 auto !important;
+}
+
+.quarkdown .row figure img,
+.quarkdown .row img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto !important;
+}
+
+/* Beautiful horizontal rule */
+.quarkdown hr {
+    border: none;
+    height: 2px;
+    background: linear-gradient(to right, transparent, #d0d7de 20%, #d0d7de 80%, transparent);
+    margin: 2em 0;
+    width: 100%;
+}
+
+/* Custom square list with hollow blue squares */
+.quarkdown .custom-square-list {
+    list-style-type: none;
+    padding-left: 0;
+}
+.quarkdown .custom-square-list li {
+    position: relative;
+    padding-left: 1.5em;
+    margin-bottom: 0.5em;
+}
+.quarkdown .custom-square-list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.4em;
+    width: 0.4em;
+    height: 0.4em;
+    border: 1.5px solid #1e3a8a;
+    background: transparent;
+}</style><div class="page-margin-content page-margin-bottom-right" data-on-left-page="bottom-right" data-on-right-page="bottom-right"><p>Dec 5, 2026</p></div><h1 id="rc-delay-and-the-transatlantic-cable-in-1858" data-decorative="">RC Delay and the Transatlantic Cable in 1858</h1><span class="heading-subtitle">Dec 5, 2026 · Hong-Sheng Zheng</span><p>If you work on chips, you probably know that wire delay will grow with the square of the length.
+It is the reason why the repeaters needed for a long global wire, and the reason nobody routes a clock across a die with a single metal line.
+This rule was actually worked out in 1854 for a cable that would lie on the bottom of the Atlantic Ocean, and the argument over it ended one man&rsquo;s career and made another man a lord.</p><h2 id="rc-delay">RC Delay</h2><p>Take a resistor <em>R</em> in series with a capacitor <em>C</em>, by charing it with a voltage <em>V</em>, it forms an exponential curve:</p><formula data-block="">V_C(t) = V\left(1 - e^{-t/RC}\right)</formula><p>The product <em>τ = R × C</em> is the <strong>time constant</strong>. After one τ the capacitor is at about 63% of <em>V</em>, after 2τ about 86%, after 3τ about 95%.
+For a digital receiver, it switches at <em>V</em>/2, roughly 0.69τ.</p><figure><img src="media/rc-charging@1672191494.png" alt="Capacitor voltage vs time in multiples of tau; V/2 crossed at 0.69 tau; 63%, 86%, 95% at 1, 2, 3 tau" style="width: 85.0%;" /></figure><p>What happens with a long wire. A wire is not just only one resistor and one capacitor.
+Every small piece of it has a bit of resistance <em>r</em> per unit length and a bit of capacitance <em>c</em> per unit length to whatever surrounds it.
+For a wire of length <em>L</em>:</p><formula data-block="">R = rL, \qquad C = cL, \qquad \tau \propto RC = rc\,L^2</formula><p>Both <em>R</em> and <em>C</em> grow with length, so their product grows with length <strong>squared</strong>. So double the wire, it gets four times slower.
+That is the whole &ldquo;law of squares&rdquo; and &ldquo;RC Delay.&rdquo;</p><blockquote class="note" style="--quote-type-label: 'Note';" data-labeled=""><p>A bigger voltage makes the final value bigger, but it does not change the shape of the curve or how long the edge takes to rise. 😅</p></blockquote><h2 id="the-cable-under-the-atlantic">The Cable Under the Atlantic</h2><p>In the 1850s the American businessman <strong>Cyrus Field</strong> wanted to connect Valentia Island in western Ireland to Trinity Bay
+in Newfoundland by telegraph. The Atlantic Telegraph Company was formed in 1856 to do it.</p><p>A submarine cable of that era was a copper core wrapped in gutta-percha (a natural rubber-like insulator).
+So it is a resistor (the copper) and a very, very long capacitor (copper, insulation, and seawater as the other plate), an RC line with two thousand miles long.</p><p>Two men had very different ideas about how to make it work.</p><div style="justify-content: center; align-items: flex-end; gap: 3.0cm;" class="stack stack-row"><figure><img src="media/kelvin@-1818507556.jpg" alt="William Thomson, later Lord Kelvin" title="William Thomson" style="height: 260.0px;" /><figcaption class="caption-bottom" data-localized-kind="Figure">William Thomson</figcaption></figure><figure><img src="media/whitehouse@946639434.jpg" alt="Edward Orange Wildman Whitehouse" title="Wildman Whitehouse" style="height: 260.0px;" /><figcaption class="caption-bottom" data-localized-kind="Figure">Wildman Whitehouse</figcaption></figure></div><p><strong>William Thomson</strong>, a young professor at the University of Glasgow, had analyzed the problem in 1854.
+He borrowed Fourier&rsquo;s mathematics for heat flowing along an iron bar and showed that a signal does not travel down a long cable like a wave.
+It diffuses, the way heat does,
+so the time it takes to show up at the far end grows with the square of the length.
+His advice was pretty simple: use
+a thicker, purer copper core (lower <em>R</em>), thicker insulation (lower <em>C</em>), and very sensitive receiving instruments so you don&rsquo;t need a big signal at the far end.</p><p><strong>Wildman Whitehouse</strong> was a surgeon by training who had taught himself electrical experiments.
+He preferred a thinner conductor and high voltages, and he publicly dismissed Thomson&rsquo;s law of squares as &ldquo;a fiction of the schools.&rdquo;
+And the company sided with Whitehouse, he became Chief Electrician, while Thomson stayed on as an unpaid director and scientific adviser.</p><h2 id="_1858-three-weeks-of-glory">1858: Three Weeks of Glory</h2><p>After several attempts in which the cable snapped, the British ship <em>Agamemnon</em> and the American ship <em>Niagara</em> met in mid-Atlantic in the summer of 1858, spliced their halves, and sailed in opposite directions. The cable was landed on 5 August, and on 16 August formal messages were exchanged. There were fireworks and celebrations on both sides of the ocean.</p><p>The signals, however, were exactly what Thomson&rsquo;s math predicted: faint and smeared out. Queen Victoria&rsquo;s 98-word congratulations to President Buchanan took about 16 hours to get through.</p><p>Whitehouse&rsquo;s answer was to push harder (Higher Voltage). At the Irish end he drove the cable with large induction coils, at roughly 2,000 volts.
+The thing is, the insulation was already in bad shape: the copper core sat off-center in places, and the cable hadn&rsquo;t been stored well. It couldn&rsquo;t take that kind of abuse and broke down. By early September, just three weeks after all the fireworks, the cable was dead. It had carried only a few hundred messages.</p><p>In RC terms, he tried to fix a time-constant problem by raising <em>V</em>. That cannot change τ. All it can do is stress the insulation, and it did.</p><h2 id="the-fight-in-the-newspapers">The Fight in the Newspapers</h2><p>Whitehouse was dismissed almost immediately,
+and he did not go quietly. He wrote to <em>The Times</em>, the company wrote back, and in late 1858 he published the whole exchange as a pamphlet: <a href="https://dai.mun.ca/PDFs/cns/RecentCorrespondance.pdf"><em>Recent Correspondence between Mr. Wildman Whitehouse and the Atlantic Telegraph Company</em></a>. It is short, and it is a lot of fun to read:</p><ul><li>On 10 August 1858, before anything had even failed, the directors already telegraphed Whitehouse that &ldquo;the cable might be injured by the application of too much battery power,&rdquo; and asked him to report how he was driving it. He later wrote that he couldn&rsquo;t understand &ldquo;the hidden meaning of the telegram,&rdquo; so he just didn&rsquo;t reply.</li><li>The directors sent an instrument expert, Mr. France, down to Valentia to help. Whitehouse&rsquo;s response: &ldquo;recall France. They have made a great mistake.&rdquo; Then he kept the guy out of the instrument room.</li><li>After he got fired, he offered to fix the cable himself, at his own cost, for a cut of the revenue. The company just replied him by telegram: &ldquo;The Directors decline to accept your assistance any way.&rdquo;</li></ul><p>Anyway, he is completely sure he is right.</p><h2 id="_1866-doing-it-thomsonrsquos-way">1866: Doing It Thomson&rsquo;s Way</h2><p>The failure wrecked money for years,
+and the American Civil War made it worse.
+Field kept raising capital anyway. In 1865 the <em>Great Eastern</em>, then the largest ship in the world, laid a new cable, which broke partway across. In 1866 she tried again and landed a cable at Heart&rsquo;s Content, Newfoundland, then went back, grappled the lost 1865 cable from the seabed, and finished that one too. Two working lines then.</p><p>The new cables followed Thomson&rsquo;s rules: a thicker, purer copper core, better insulation, strict testing during manufacture, and modest voltages read by Thomson&rsquo;s <strong>mirror galvanometer</strong>, which bounced a beam of light off a tiny mirror on the needle so that very small currents made a visible spot of light move across a scale. Lower <em>R</em>, lower <em>C</em>, and a receiver that needs very little charge. Transatlantic telegraphy finally became a working business.</p><p>An official inquiry in 1861 put most of the blame for 1858 on Whitehouse&rsquo;s high voltages. Later analysis of recovered cable (notably by Donard de Cogan in 1985) showed that the manufacturing defects were serious too; the high voltages most likely just finished off insulation that was already fragile.</p><h2 id="what-happened-to-them">What Happened to Them</h2><p><strong>Thomson</strong> was knighted after the 1866 success and made Baron Kelvin in 1892. His mirror galvanometer and later his siphon recorder became standard equipment on submarine cables and earned him a lot in patent royalties. You know him today mostly from thermodynamics and the Kelvin temperature scale.</p><p><strong>Whitehouse</strong> kept defending himself in print but mostly left the cable business. A few modern historians have argued his early measurement work deserves more credit than it gets, but he is mainly remembered as the man who argued with the law of squares and lost.</p><h2 id="back-to-the-chip">Back to the Chip</h2><p>The same diffusion behavior still decides how fast a long wire on a chip can be. On-chip wires are thin, so <em>r</em> is pretty large, and they sit close to their neighbors, so <em>c</em> is large. A wire that crosses a large part of the die can easily be slower than the logic at either end of it. The fixes are the same ideas Thomson had, just at a much smaller scale: make the wire wider or thicker where you can, space it away from other wires, and most importantly break it into short pieces with repeaters, so that you pay for many small <em>L</em>² delays instead of one huge one.</p><h2 id="further-reading">Further Reading</h2><ol><li><a href="https://dai.mun.ca/PDFs/cns/RecentCorrespondance.pdf">Recent Correspondence between Mr. Wildman Whitehouse and the Atlantic Telegraph Company (1858)</a> — The pamphlet Whitehouse published after his dismissal: his letters, the company&rsquo;s replies, and the telegrams from August 1858.</li><li><a href="https://en.wikipedia.org/wiki/Transatlantic_telegraph_cable">Transatlantic telegraph cable (Wikipedia)</a> — Overview of the 1857–1866 attempts.</li><li><a href="https://atlantic-cable.com/">Atlantic-Cable.com</a> — A large archive on the history of submarine telegraph cables, including the 1858 and 1866 cables.</li><li><a href="https://en.wikipedia.org/wiki/Elmore_delay">Elmore delay (Wikipedia)</a> — The standard way to estimate RC delay on chip interconnect.</li></ol><script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/armasm.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/lisp.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/scheme.min.js"></script>
+<script>
+(function() {
+    function rehighlight() {
+        if (typeof hljs !== 'undefined' && hljs.highlightAll) {
+            hljs.highlightAll();
+        }
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', function() {
+            setTimeout(rehighlight, 200);
+        });
+    } else {
+        setTimeout(rehighlight, 200);
+    }
+})();
+</script><script>
+// Image lightbox functionality
+(function() {
+    function initLightbox() {
+        // Check if already initialized
+        if (document.querySelector('.image-lightbox')) return;
+
+        // Create lightbox modal
+        const lightbox = document.createElement('div');
+        lightbox.className = 'image-lightbox';
+        lightbox.innerHTML = '<span class="image-lightbox-close">&times;</span><img src="" alt="">';
+        document.body.appendChild(lightbox);
+
+        const lightboxImg = lightbox.querySelector('img');
+        const closeBtn = lightbox.querySelector('.image-lightbox-close');
+
+        function openLightbox(img) {
+            lightboxImg.src = img.src;
+            lightboxImg.alt = img.alt || '';
+            lightbox.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            lightbox.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        // Use event delegation for all images
+        document.addEventListener('click', function(e) {
+            const img = e.target.closest('.quarkdown figure img, .quarkdown img');
+            if (img && !img.closest('.image-lightbox')) {
+                e.preventDefault();
+                openLightbox(img);
+            } else if (e.target === closeBtn || e.target === lightbox) {
+                closeLightbox();
+            }
+        });
+
+        // Close with ESC key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && lightbox.classList.contains('active')) {
+                closeLightbox();
+            }
+        });
+    }
+
+    // Initialize when DOM is ready
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initLightbox);
+    } else {
+        initLightbox();
+    }
+})();
+</script><script>
+// Code block reference text functionality
+(function() {
+    function initCodeRefs() {
+        // Find all elements with data-code-ref attribute and match them to code blocks
+        const refElements = document.querySelectorAll('[data-code-ref]');
+        refElements.forEach(function(refEl) {
+            // Skip if already processed
+            if (refEl.hasAttribute('data-ref-processed')) return;
+
+            const refText = refEl.getAttribute('data-code-ref');
+            if (!refText) return;
+
+            // Find the next pre element after this element
+            let nextSibling = refEl.nextElementSibling;
+            while (nextSibling) {
+                if (nextSibling.tagName === 'PRE') {
+                    nextSibling.setAttribute('data-ref', refText);
+                    refEl.style.display = 'none';
+                    refEl.setAttribute('data-ref-processed', 'true');
+                    break;
+                }
+                nextSibling = nextSibling.nextElementSibling;
+            }
+        });
+
+        // Find all code blocks with data-ref attribute and create display elements
+        const codeBlocks = document.querySelectorAll('.quarkdown pre[data-ref]');
+        codeBlocks.forEach(function(pre) {
+            // Skip if already processed
+            if (pre.hasAttribute('data-ref-processed')) return;
+
+            const refText = pre.getAttribute('data-ref');
+            if (refText && !pre.querySelector('.code-ref-text')) {
+                const refElement = document.createElement('span');
+                refElement.className = 'code-ref-text';
+                refElement.textContent = refText;
+                pre.appendChild(refElement);
+            }
+
+            pre.setAttribute('data-ref-processed', 'true');
+        });
+    }
+
+    // Initialize when DOM is ready
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initCodeRefs);
+    } else {
+        initCodeRefs();
+    }
+
+    // Also run after a short delay to catch dynamically loaded content
+    setTimeout(initCodeRefs, 100);
+
+    // Use MutationObserver to handle dynamically added code blocks
+    const observer = new MutationObserver(function(mutations) {
+        initCodeRefs();
+    });
+    observer.observe(document.body, {
+        childList: true,
+        subtree: true
+    });
+})();
+</script>
+</main>
+<aside id="margin-area-right" class="margin-area"></aside>
+</body>
+</html>
