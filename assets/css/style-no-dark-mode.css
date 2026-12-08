@@ -45,6 +45,7 @@ email { font-size: 14px; font-family: "Ubuntu Mono"; }
 .playground a b { color: #043361; font-weight: 500; font-family: "Ubuntu Mono", Monaco, monospace; }
 .playground a:hover { color: #069; }
 .playground a:hover b { color: #069; }
+.playground-mobile { display: none; }
 
 .icon-button i { background: none; color: white; height: 3.6rem; left: 0; line-height: 3.6rem; position: absolute; top: 0; -webkit-transition: all 0.3s; -moz-transition: all 0.3s; -o-transition: all 0.3s; transition: all 0.3s; width: 3.6rem; z-index: 10; }
 
@@ -156,6 +157,8 @@ footer { width: 232px; float: left; position: fixed; bottom: 30px; -webkit-font-
   header a small { display: inline; }
   header ul { position: absolute; right: 50px; top: 52px; }
   .image.avatar img { border-radius: 100%; width: 117px; padding: 20px; }
+  .playground-desktop { display: none; }
+  .playground-mobile { display: block; margin-top: 2.4rem; }
   #head1o2 { visibility: hidden; }
   #head2o2 { visibility: hidden; } }
 @media print, screen and (max-width: 960px) { body { word-wrap: break-word; padding: 15px; }
