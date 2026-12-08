@@ -24,6 +24,28 @@
 
 email { font-size: 14px; font-family: "Ubuntu Mono"; }
 
+.playground { margin: 2.4rem 0 0; font-size: 15px; line-height: 1.7; text-align: left; }
+.playground-mark {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0 0 1.6rem;
+  color: #8aa0b5;
+  line-height: 1;
+}
+.playground-mark::before,
+.playground-mark::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #c5d0db 25%, #c5d0db 75%, transparent);
+}
+.playground-mark i { font-size: 0.85rem; }
+.playground a { display: block; padding-left: 0.55rem; color: #595959; }
+.playground a b { color: #043361; font-weight: 500; font-family: "Ubuntu Mono", Monaco, monospace; }
+.playground a:hover { color: #069; }
+.playground a:hover b { color: #069; }
+
 .icon-button i { background: none; color: white; height: 3.6rem; left: 0; line-height: 3.6rem; position: absolute; top: 0; -webkit-transition: all 0.3s; -moz-transition: all 0.3s; -o-transition: all 0.3s; transition: all 0.3s; width: 3.6rem; z-index: 10; }
 
 .icon-button .icon-twitter { color: #4099ff; }
@@ -54,9 +76,9 @@ papertitle { font-weight: 600; font-size: 100%; }
 
 .image.avatar:before { display: none; }
 
-.image.avatar img { border-radius: 100%; width: 45%; padding: 20px; }
+.image.avatar img { border-radius: 100%; width: 100%; padding: 12px; box-sizing: border-box; }
 
-#header .image.avatar { margin: 0 0 1em 0; width: 8.00em; }
+header .image.avatar { margin: 0 0 1em 0; width: 10em; }
 
 h3, h4, h5, h6 { font-weight: 600; color: #043361; margin: 0 0 20px; }
 
