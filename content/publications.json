@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Python in the front, party in the Backline: compiling quantum workloads across CPUs, GPUs, and FPGAs",
+    "authors": [
+      "Joseph K. L. Lee",
+      "Mehrdad Malekmohammadi",
+      "Hong-Sheng Zheng",
+      "Shuli Shu",
+      "Cheick Doumbia",
+      "Kalman Szenes",
+      "Mehran Zamani Abnili",
+      "Thomas Ainsworth",
+      "Matthew Seymour",
+      "Thomas Germain",
+      "Leonhard Neuhaus",
+      "Josh Izaac",
+      "Lee J. O'Riordan"
+    ],
+    "venue": "arXiv preprint arXiv:2609.09270, 2026",
+    "url": "https://arxiv.org/abs/2609.09270",
+    "image": "./assets/img/backline.jpg",
+    "pdf": "https://arxiv.org/pdf/2609.09270"
+  },
+  {
+    "title": "StreamNet++: Memory-Efficient Streaming TinyML Model Compilation on Microcontrollers",
+    "authors": [
+      "Chen-Fong Hsu",
+      "Hong-Sheng Zheng",
+      "Yu-Yuan Liu",
+      "*Tsung Tai Yeh"
+    ],
+    "venue": "ACM Transactions on Embedded Computing Systems (TECS), 2025",
+    "url": "https://dl.acm.org/doi/10.1145/3706107",
+    "image": "./assets/img/streamnet++.jpg"
+  },
+  {
+    "title": "TinyTS:Memory-Efficient TinyML Model Compiler Framework on Microcontrollers",
+    "authors": [
+      "Yu-Yuan Liu",
+      "Hong-Sheng Zheng",
+      "Yu-Fang Hu",
+      "Chen-Fong Hsu",
+      "*Tsung Tai Yeh"
+    ],
+    "venue": "High-Performance Computer Architecture (HPCA), 2024",
+    "url": "https://ieeexplore.ieee.org/document/10476479",
+    "image": "./assets/img/tinyts.png"
+  },
+  {
+    "title": "StreamNet:Memory-Efficient Streaming Tiny Deep Learning Inference on the Microcontroller",
+    "authors": [
+      "Hong-Sheng Zheng",
+      "Yu-Yuan Liu",
+      "Chen-Fong Hsu",
+      "*Tsung Tai Yeh"
+    ],
+    "venue": "Neural Information Processing Systems (NIPS), 2023",
+    "url": "https://neurips.cc/virtual/2023/poster/72782",
+    "image": "./assets/img/streamnet.jpg",
+    "pdf": "https://neurips.cc/virtual/2023/poster/72782"
+  }
+]

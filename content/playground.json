@@ -1,0 +1,12 @@
+[
+  {
+    "name": "kmviz",
+    "description": "K-map minimizer",
+    "url": "https://rniczh.github.io/kmviz/"
+  },
+  {
+    "name": "reviz",
+    "description": "regex -> DFA",
+    "url": "https://rniczh.github.io/reviz/"
+  }
+]

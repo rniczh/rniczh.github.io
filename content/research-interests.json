@@ -1,0 +1,14 @@
+[
+  {
+    "label": "TinyML",
+    "text": "focus on peak memory reduciton, compiler optimization"
+  },
+  {
+    "label": "Polyhedral Compiler",
+    "text": "program anylsis, tiling and loop optimization"
+  },
+  {
+    "label": "Algo/Schedule Decoupled Compiler",
+    "text": "Halide/TVM based schedule language and compiler design"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "date": "2026-10",
+    "text": "Recognized as a Top Reviewer for NeurIPS 2026 🏆"
+  },
+  {
+    "date": "2026-09",
+    "text": "Our paper on Backline, a heterogeneous compilation and runtime framework for quantum workloads across CPUs, GPUs, and FPGAs, is released on arXiv.",
+    "link": {
+      "text": "arXiv",
+      "url": "https://arxiv.org/abs/2609.09270"
+    }
+  },
+  {
+    "date": "2025-11",
+    "text": "New Blog section is added to the website 🎉",
+    "link": {
+      "text": "New Blog section",
+      "url": "./blog/index.html"
+    }
+  },
+  {
+    "date": "2025-08",
+    "text": "Served as a reviewer for NeurIPS 2025, evaluating 5 machine learning papers on inference and training topics"
+  },
+  {
+    "date": "2025-01",
+    "text": "Our paper about multi-hierachy StreamNet inference in TinyML is accepted to TECS 2025."
+  },
+  {
+    "date": "2023-10",
+    "text": "Our paper about memory-efficient optimiztion in TinyML is accepted to HPCA 2024."
+  },
+  {
+    "date": "2023-09",
+    "text": "Our paper about hybrid(1D/2D) streaming approach applied on patch-based inference in TinyML is accepted to NeurIPS 2023."
+  }
+]
